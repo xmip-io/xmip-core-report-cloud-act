@@ -14,6 +14,7 @@ use report::regulation::{Regulation, Requirement};
 use report_exposure::{Exposure, Reach};
 
 /// The CLOUD Act.
+#[derive(Clone, Copy, Debug)]
 pub struct CloudAct;
 
 const REQUIREMENTS: &[&dyn Requirement] = &[
